@@ -1,0 +1,14 @@
+{
+  "app_name": "DEMO WALLET",
+  "amount": "25,000.00",
+  "currency": "PKR",
+  "sender_name": "Demo Buyer",
+  "receiver_name": "Bilal Mobile Shop",
+  "receiver_account_masked": "0345*****90",
+  "transaction_id": "111111111111",
+  "date_time": "2027-03-01 03:15:00",
+  "fee": "0.00",
+  "balance_shown": "12,300.50",
+  "status_text": "Transaction successful",
+  "visual_oddities": []
+}

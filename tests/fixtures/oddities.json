@@ -1,0 +1,17 @@
+{
+  "app_name": "DEMO WALLET",
+  "amount": "4,750.00",
+  "currency": "PKR",
+  "sender_name": "Demo Buyer",
+  "receiver_name": "Ayesha Traders",
+  "receiver_account_masked": "0300*****67",
+  "transaction_id": "DM48213907165",
+  "date_time": "2026-11-25 14:32:10",
+  "fee": "0.00",
+  "balance_shown": "12,300.50",
+  "status_text": "Transaction successful",
+  "visual_oddities": [
+    "amount digits are sharp but the rest of the screen is blurry",
+    "receiver name uses a different font from the other lines"
+  ]
+}

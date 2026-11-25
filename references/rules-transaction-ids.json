@@ -1,0 +1,12 @@
+{
+  "note": "No official public statement of the consumer-facing transaction ID format was found for any app. The checker only applies generic sanity checks (very short, repeated or counting digits) and prints UNVERIFIED RULE.",
+  "rules": [
+    {"app": "JazzCash", "rule": "Consumer transaction ID length and format", "verified": false,
+     "source_url": "https://sandbox.jazzcash.com.pk/SandboxDocumentation/v4.2/ApiReferences.html", "checked": "2026-11-26",
+     "detail": "Only merchant-gateway fields are documented (pp_TxnRefNo up to 20 characters, set by the merchant; RRN 12 digits). These are not the ID shown in the consumer app. Ask JazzCash support."},
+    {"app": "Easypaisa", "rule": "Consumer transaction ID length and format", "verified": false,
+     "source_url": "https://www.easypaisa.com.pk", "checked": "2026-11-26", "detail": "No official format found."},
+    {"app": "Bank apps / UPI-style apps", "rule": "Transaction ID format", "verified": false,
+     "source_url": "", "checked": "2026-11-26", "detail": "Not checked. Formats differ per bank. Add a rule here only with an official source."}
+  ]
+}

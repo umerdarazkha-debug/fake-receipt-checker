@@ -33,6 +33,10 @@ Ask Claude: "Check this payment screenshot, my shop name is X." Or run the scrip
 - Transaction ID formats are unverified; no official public format was found. Add rules only with a source.
 - Scores and thresholds are judgement calls, not measured error rates.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. More free tools are on [my site](https://umerdarazkha-debug.github.io/#tools).
+
 ## License
 
 MIT
